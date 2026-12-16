@@ -8,8 +8,8 @@ Date: 16 December 2026. Written to the BRIEF.md rules (public sources, generic q
 - Consequence: **no MCS register entry, no MCS certificate number, and no Companies House record was verified at source.** Every accreditation is "claimed only" (directory or company text seen in a search summary). Companies House data for 4 firms comes from search-result summaries of Companies House/Endole pages, not from opening the register.
 - Queries were generic (area + "solar installer"); no project details were used.
 - 44 distinct companies are in the CSV plus 2 Liverpool-based firms flagged `X` (excluded from the count). Tiers:
-  - **A (13 rows)**: a listing places the base on the Wirral (CH41-CH63) or Ellesmere Port.
-  - **B (17 rows)**: regional firm (Chester/Cheshire/Flintshire/Wrexham/Merseyside) with a claimed or plausible Wirral reach.
+  - **A (14 rows)**: a listing places the base on the Wirral (CH41-CH63) or Ellesmere Port.
+  - **B (16 rows)**: regional firm (Chester/Cheshire/Flintshire/Wrexham/Merseyside) with a claimed or plausible Wirral reach.
   - **C (14 rows)**: appeared in Wirral/Ellesmere Port/Merseyside directory searches; base and coverage not confirmed. Treat as weak candidates.
 - The 35-company target is met only by counting tier C. **Confirmed Wirral-serving with explicit evidence is about 18 (A plus the B firms with explicit Wirral claims).** The rest need a fetch-enabled re-run.
 - Directory counts (Rated People "49 specialists" in both Wallasey and Neston; BestBuilders "95+" in Birkenhead) are lead-generation marketing numbers and were not used. Checkatrade's Merseyside solar category showed only 4 approved installers.
@@ -19,8 +19,8 @@ Date: 16 December 2026. Written to the BRIEF.md rules (public sources, generic q
 | Item | Count |
 |---|---|
 | Distinct companies in CSV (excl. Liverpool-flagged) | 44 |
-| Tier A (Wirral/Ellesmere Port base) | 13 |
-| Tier B (regional, Wirral claimed/plausible) | 17 |
+| Tier A (Wirral/Ellesmere Port base) | 14 |
+| Tier B (regional, Wirral claimed/plausible) | 16 |
 | Tier C (unconfirmed coverage) | 14 |
 | With a Companies House number captured | 6 (GENr8, Smart Energi, E-Verve, SolarTech, Atlantic, Domelec) |
 | With any published price | 0 company-specific (see section 3) |
