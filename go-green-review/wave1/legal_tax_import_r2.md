@@ -1,12 +1,274 @@
-# Round 2 – Legal, tax and import verification (PARTIAL – work in progress, 16 Dec 2026)
+# Round 2: legal, tax, import and product-compliance verification
 
-## A. VAT on solar + battery installation from 1 April 2027 – VERIFIED (page opened)
-- VATA 1994 Sch 7A Group 2 (current revised text, legislation.gov.uk, opened 16 Dec 2026): heading "Installation of energy-saving materials from 1st April 2027". Item 1: "Relevant supplies of services of installing energy-saving materials in— (a) residential accommodation, or (b) a building intended for use solely for a relevant charitable purpose." Item 2: "Relevant supplies of energy-saving materials by a person who installs those materials in— (a) residential accommodation, or (b) ...". Note 6: "'relevant supplies' means supplies made on or after 1st April 2027."
-- SI 2023/376 art 4(3)(c)-(d) OMITTED item 3, Note A1 (60% materials test), Note 4 (qualifying person) and Note 5 (relevant housing association) – i.e. the social-policy and 60% conditions do NOT return. 5% is unconditional for qualifying installs in residential accommodation.
-- Budget 2026 OOTLAR para 2.22 (published 5 Nov 2026): rate "will revert to 5 per cent from 1 April 2027"; heat batteries added from 1 Apr 2027. No extension of zero rate.
+**Scope:** a UK domestic solar PV + battery installer (new Ltd company) in Liverpool and the Wirral. It trades from May 2027 and imports from China from Phase 2.
 
-## B. Duty – partial
-- 8541430000 PV modules: third-country duty 0%, no anti-dumping/CVD measures listed (API, 16 Dec 2026 and as_of 2027-02-01).
-- 8504408490 (inverters with MPPT, other) / 8504408790 / 8504409590 / 8504406090: 0%, no trade remedies.
-- 8507600090 Li-ion: 2% (measure end-dated 31 Dec 2026 – checking 2027).
-(file will be completed)
+**Prepared:** 16 December 2026, from primary public sources only.
+
+**Status of this file:** it is a complete replacement for two round-1 notes:
+- `wave1/legal_company_tax_employment.md`
+- `wave1/legal_import_product.md`
+
+**This is not legal or tax advice.** A chartered accountant and a customs broker should confirm the items marked for action.
+
+## 0. Method and verification levels
+- **WebSearch calls used: 0** (limit 10). Every figure below comes from opening primary pages directly. The sources were:
+  - legislation.gov.uk (revised text and "as made" SIs);
+  - the GOV.UK Content API and GOV.UK site search;
+  - the UK Trade Tariff API (`/api/v2/commodities`, `/api/v2/headings`, including `?as_of=2027-02-01`);
+  - Budget 2026 OOTLAR and its Annex A;
+  - HMRC, Companies House, OPSS, DWP and DBT guidance;
+  - the Environment Agency charging scheme.
+- **Verification levels used in the tables:**
+  - **V** = verified (primary page opened today; the quote or number was read on the page).
+  - **V-partial** = primary page opened, but the specific point is inferred from it rather than stated in it.
+  - **K** = not re-opened this round. It rests on a statute or manual reference, which is given.
+  - **NS** = not stated / not found.
+- No project name, owner or project detail was used in any query or URL.
+- £ = GBP. Calculations are labelled **estimated**, with the method shown.
+
+---
+
+## 1. Summary table
+
+| # | Item | Study assumption | Verified position | Exact source + date | Level | £ impact (estimated) |
+|---|---|---|---|---|---|---|
+| A1 | VAT rate on installing PV + battery in homes, from 1 Apr 2027 | 0% until 31 Mar 2027, then 5% | **5%, with NO social-policy conditions and NO 60% materials test.** Sch 7A Group 2 items 1 and 2 (in force for "relevant supplies", i.e. supplies made on or after 1 Apr 2027) cover installation services, and materials supplied by the installer, "in (a) residential accommodation, or (b) a building intended for use solely for a relevant charitable purpose". SI 2023/376 art 4(3)(c)–(d) **omitted item 3, Note A1 (the 60% test), Note 4 ("qualifying person") and Note 5 ("relevant housing association")**. | legislation.gov.uk VATA 1994 Sch 7A (revised, up to date to 11 Dec 2026), opened 16 Dec 2026; SI 2023/376 as made (28 Mar 2023); SI 2019/958 as made (shows what Notes A1/4/5 were) | **V** | **£0 change to the study.** The round-1 downside case (20% on materials-heavy jobs ≈ £1,403/job, £47.7k in year 1) **does not arise** |
+| A2 | Zero-rate end date | 31 Mar 2027 | Sch 8 Group 23 Note 3: relevant supplies "on or after 1st April 2022 and before 1st April 2027" (GB). VAT Notice 708/6 §2.1: "From 1 April 2027 onwards these will revert to the reduced rate of VAT of 5%." | Sch 8 revised XML, legislation.gov.uk (opened 16 Dec 2026); VAT Notice 708/6 (GOV.UK, last updated 31 Jan 2024) | **V** | none |
+| A3 | Budget 2026 (28 Oct 2026) changes to the relief | n/a | **No extension of the 0% rate.** OOTLAR 2.22: "the rate of VAT relief for energy-saving materials will revert to 5 per cent from 1 April 2027". **Heat batteries** will be added from 1 Apr 2027. Separately (OOTLAR 2.20), the 0% rate on *domestic electricity* is extended to 30 Jun 2027. That is a different relief. | Budget 2026 OOTLAR, GOV.UK, published 5 Nov 2026 | **V** | Domestic-electricity 0% slightly lowers customers' grid-price savings until Jun 2027. Negligible to payback |
+| A4 | Batteries and retrofit batteries | 5% (retrofit £5,500 incl. VAT) | Sch 7A Gp 2 Note 1(1)(l) covers "electrical storage batteries" intended solely to store electricity supplied to the dwelling or generated by a microgeneration system (Note 1(2)). Smart diverters are covered at (m). Notice 708/6 §2.19 covers stand-alone grid-charged batteries and retrofits. A battery fitted with PV is normally ancillary to a single supply. | Sch 7A Gp 2 Notes 1(1)(l),(m), 1(2)–(5) (inserted by SI 2024/24 from 1 Feb 2024); Notice 708/6 §2.19 | **V** | none |
+| A5 | Supply-only | n/a | Materials sold without installation are **standard-rated (20%)**. Notice 708/6 §2.3: "if you supply energy-saving materials without installing them your supply will be standard-rated". | Notice 708/6 §2.3 | **V** | Any "kit-only" sales must be priced at 20% |
+| A6 | Revenue net of VAT | Prices "incl. 5% VAT" | Net revenue = gross ÷ 1.05 | VATA 1994 s.19 | K | If the study used gross prices as revenue: overstated by £561/job (weighted £11,788 × 5/105), about £19.1k in year 1 |
+| A7 | VAT registration threshold | not stated | **£90,000** registration / **£88,000** deregistration, for both Apr 2026 and Apr 2027. Registration is compulsory at the study's volumes. | OOTLAR Annex A "VAT registration and deregistration thresholds" (5 Nov 2026) | **V** | Repayment-trader position: input VAT at 20% on materials, output VAT at 5% |
+| B1 | Duty: PV modules | £750/container in total | Code **8541 43 00 00** ("Photovoltaic cells assembled in modules or made up into panels"). **Third-country duty 0.00%** (from 1 Jan 2022). **No anti-dumping or countervailing measure** on the commodity, today or as of 1 Feb 2027. Codes 8541430010/…90 do not exist in the UK tariff. | Trade Tariff API v2 `commodities/8541430000` (16 Dec 2026, and `?as_of=2027-02-01`) | **V** | £0 |
+| B2 | "ADD 2292 at 53.4% / 11.5%" (round 1) | n/a | **Not current.** The GOV.UK notice "Solar panels and cells originating or consigned from China, Malaysia and Taiwan (ADD 2292)", published 5 Sep 2018, says the EU anti-dumping and countervailing duties "expired at 23:59:59 on 3 September 2018. These duties will not apply to the products from 4 September 2018." The UK did not carry them over: the tariff shows no measure. It is not a "without origin documents" rule. | GOV.UK publication ADD 2292 (opened 16 Dec 2026); Trade Tariff API | **V** | £0 |
+| B3 | Duty: hybrid inverters | assumed 0% | 8504 40 is split. **8504 40 84 90** = inverters "with maximum power point tracking functionality", other. Hybrid PV inverters are most likely here; **8504 40 87 90** is other inverters; **8504 40 95 90** is other static converters; **8504 40 60 90** is accumulator chargers. **All 0.00%** third-country duty. **No trade remedies**, today or as of Feb 2027. Code 8504409090 does not exist. | Trade Tariff API `headings/8504`, `commodities/8504408490`, `8504408790`, `8504409590`, `8504406090` (16 Dec 2026 + as_of 2027-02-01) | **V** (rates); classification is V-partial (needs a broker or an Advance Tariff Ruling) | £0 |
+| B4 | Duty: Li-ion batteries | about 2% | Until 31 Dec 2026: **8507 60 00 90 = 2.00%**. **From 1 Jan 2027 the code is replaced** by 8507 60 10 xx (cells) and 8507 60 90 xx (other). A home LFP pack falls under **8507 60 90 90 "Other" = 2.00%** from 1 Jan 2027. The 0% suspension on that line applies only to footnote-DS741 goods (48 V / 12 V vehicle packs) and to authorised use, **not to home storage**. No trade remedies. | Trade Tariff API `commodities/8507600090` (now) and `headings/8507?as_of=2027-02-01`, `commodities/8507609090?as_of=2027-02-01` | **V** | About £556 per container (estimated: 2% × ~£27.8k battery FOB from round 1). About £600 on a CIF basis. The study's £750 is adequate |
+| B5 | Duty: aluminium mounting rails, unassembled profiles | Mounting bought in the UK | **7610 90 90 10** (bars, profiles, tubes, unassembled, not welded): **6.00% MFN + definitive anti-dumping duty on Chinese origin (AD0012)**. Rates: Press Metal 15.6%; Shandong Nanshan 0%; Haomei 11.4%; non-sampled co-operating exporters 15.4%; **all other exporters 35.1%**. The company-specific rate needs a D008 invoice declaration; without it, 35.1% applies. Additional code **8A04 exempts** "aluminium structures or parts of structures, sub-assemblies, products that are imported in 'finished goods kit'…". The measure runs to **16 Dec 2027** (5-year term; an expiry review was not checked). The same ADD applies to 7604 29 10 00 and 7604 29 90 90 profiles. | Trade Tariff API `commodities/7610909010` and `7604299090` (16 Dec 2026), measure type 552, legal act "Taxation notice 2022/11" | **V** | If mounting were imported: 6% + up to 35.1% on rail value. Example (estimated): £10k CIF of rails per container × 41.1% = **£4.1k**. Not relevant while mounting is bought in the UK |
+| B6 | Duty: mounting kits, assembled parts, clamps | — | **7610 90 90 91 / 92 / 95** (sub-assemblies, packaged kits, other): **6.00%, no ADD**. **7616 99 90 99** (other articles of aluminium, e.g. clamps and hooks): **6.00%**. Its 0% suspension needs a specific footnote and authorised use (not checked as applicable). 7616999090 does not exist. | Trade Tariff API (same date) | **V** | 6% of mounting value if imported |
+| B7 | Duty: cables and connectors | — | 8544 42 90 90 (≤1 kV with connectors): 2.00%. 8544 49 95 90 (80 V–1 kV, no connector): 2.00%. **8544 60 10 90 (>1 kV, copper; most 1.5 kV DC PV cable)**: 2.00%. 8544 60 10 10 and 8544 42 90 45 (solar connector systems): 2.00%. No trade remedies. | Trade Tariff API (same date) | **V** | Small (2% of cable value) |
+| B8 | CBAM | missing | UK CBAM starts 1 Jan 2027. Finance Bill 2026-27 makes a minor scope fix (ferro-silicon). Whether aluminium articles in 7610/7616 are in scope, and the £50k threshold, were **not re-opened** this round. | OOTLAR 1.73 (5 Nov 2026) | V-partial / NS | Probably £0 while under the threshold (not verified) |
+| C1 | WEEE producer status | missing | The importer that first places EEE on the UK market is the producer. **Under 5 t a year:** register as a small producer with the regulator by 31 Jan, or within 28 days of first placing EEE on the market. **5 t or more:** must join a **producer compliance scheme (PCS)**, by 15 Nov each year or within 28 days of entering the market. Must also mark products with the crossed-out wheelie bin and keep records for 4 years. Distributor take-back duties apply when selling to householders. | GOV.UK "Electrical and electronic equipment (EEE): producer responsibilities" (updated 12 Aug 2025) | **V** | Phase 1 (UK wholesaler is the producer): £0. Phase 2: about 13.4 t per container (round-1 estimate) means a PCS is required |
+| C2 | WEEE regulator fees | not stated | EA annual charges: **small producer £33.48**; per PCS member (UK-established, VAT-registered, not small) **£836.89**, paid by the scheme and normally passed on. PCS service and obligation fees for PV: **not published (NS)**. | Waste (Miscellaneous) (England) Charging Scheme 2018, consolidated to Aug 2025, GOV.UK (updated 26 Oct 2026) | **V** (EA fee); NS (PCS price) | About £0.84k a year plus PCS fees (estimated; obtain 2 PCS quotes) |
+| C3 | Batteries: producer registration | missing | Home batteries: classification as **industrial** is V-partial. They are not hand-carried; the guidance says industrial batteries are "of any size or weight" and portable batteries can be "hand-carried by an average natural person without difficulty". An industrial battery producer must **register with OPSS on the NPWD within 28 days** of first placing batteries on the market and **report tonnage, chemistry and brand by 31 March** for the previous year. It must also **take back waste industrial batteries free of charge** from end users (when supplying new batteries, if of the same chemistry, or if they cannot be returned to another producer) and tell end users how to return them. No registration fee for industrial producers is shown. The EA's £30 charge is for *portable* small producers. | GOV.UK "Waste batteries: producer responsibility" (updated 11 May 2026); "Regulations: waste batteries" (OPSS); EA Charging Scheme 2018 para 12(6) | **V** / V-partial (classification) | Registration £0 (no fee found). Take-back and recycling cost: NS. Phase 1 (UK wholesaler as importer) has no producer duty |
+| C4 | New UK battery regulations | — | **No GB reform consultation found on GOV.UK.** Only "EU Batteries Regulations in Northern Ireland" guidance (17 Oct 2026) and a DBT "EU Battery Passport" survey (10 Jul 2026), both NI/EU-facing. The round-1 "autumn 2026 consultation" (DAERA) is not confirmed. | GOV.UK site search (16 Dec 2026) | NS | Watch item |
+| D1 | NLW | admin £17.5k p/t | **£12.71 (Apr 2026) and £13.21 (Apr 2027)** for age 21+. 18–20: £10.85 / £11.27. Under 18 and apprentice: £8 / £8.31. | GOV.UK "National Minimum Wage and National Living Wage rates" (opened 16 Dec 2026) | **V** | At £13.21 the £17.5k admin role caps at about 25.5 h/week (17,500 ÷ 13.21 ÷ 52) |
+| D2 | Employer NIC | not explicit | **15%** above the secondary threshold of **£96/week (≈ £5,000/yr)**, in both 2026/27 and 2027/28. Thresholds are frozen to 2030/31, except the LEL (£133/wk in 2027/28). | OOTLAR Annex A and OOTLAR 2.1 (5 Nov 2026) | **V** | Gross employer NIC on £93.5k payroll ≈ **£11,775/yr** (estimated: 15% × (93,500 − 3 × 5,000)) |
+| D3 | Employment Allowance | not stated | **£10,500** in 2026/27 and 2027/28. Not available "if your company has just one director and that director is the only employee liable for secondary Class 1 NI". The £100k cap was removed from April 2025. One claim per group. Must be claimed each tax year. | GOV.UK "Employment Allowance"; Annex A | **V** | Net employer NIC ≈ **£1,275/yr** (estimated) |
+| D4 | Auto-enrolment | not stated | Qualifying earnings band **£6,240–£50,270**, unchanged for 2027/28 (DWP review, 3 Nov 2026). The trigger is stated as unchanged; the £10,000 figure was not read on this page and is K. Employer minimum is 3% (K, Pensions Act 2008 s.20). | DWP "Review of the AE Earnings Trigger and Qualifying Earnings Band for 2027 to 2028" (3 Nov 2026) | **V** (band), K (3%) | ≈ **£2,243/yr** (estimated: 3% × (41,760 + 21,760 + 11,260)) |
+| D5 | SSP | not stated | Day-one SSP and removal of the LEL from **6 Apr 2026**. Rate **£123.25/week** (2026/27) or 80% of average weekly earnings if lower. Not recoverable. | ERA timeline update (GOV.UK, 2 Dec 2026); "Rates and thresholds for employers 2026 to 2027" (updated 1 Dec 2026) | **V** | Small: about 3 extra paid days per sickness spell |
+| D6 | Employment Rights Act 2025 | not stated | **Unfair-dismissal qualifying period cut to 6 months for dismissals from 1 Jan 2027**, with the compensatory award uncapped. Tribunal time limit is 6 months (from 1 Oct 2026). Duty to prevent sexual harassment ("all reasonable steps", including by third parties) from 30 Oct 2026. Fire-and-rehire curbs from Mar 2027. Bereavement leave and organisation-wide collective-redundancy threshold from Apr 2027. Flexible working and pregnancy protections from Oct 2027. Umbrella companies from Dec 2027. Zero-hours reforms: date to follow. | GOV.UK "Plan to Make Work Pay and Employment Rights Act: timeline update" (updated 2 Dec 2026) | **V** | HR/advice £1–3k/yr (estimated, unsourced). Key risk: the MCS-supervisor electrician gains protection after 6 months |
+| D7 | CIS (company as contractor) | £250/day installers; scaffolding | Must register as a contractor **before taking on the first subcontractor**. Deductions: **20% registered, 30% unregistered, 0% gross**. Installing "power supply" systems and "erection of scaffolding" are construction operations (same list as the DRC). | GOV.UK "What you must do as a CIS contractor"; DRC guidance list | **V** | Cash-neutral; admin only |
+| D8 | VAT domestic reverse charge | not stated | Applies to "standard and reduced rate VAT services" between VAT-registered businesses that are reported in CIS. **From 1 Apr 2027, a VAT-registered subcontractor's 5% installation supply to the company is caught**; the company self-accounts. The end-user exclusion (sales to householders) is K (VAT reverse charge technical guide, not opened). | GOV.UK "Check when you must use the VAT domestic reverse charge…" | V / K | Cash-neutral |
+| D9 | Status of day-rate installers | self-employed £250/day | Unchanged from round 1. CIS does not decide employment status. | K (HMRC ESM) | K | +£3.3k to +£6.4k a year if reclassified (round-1 estimate) |
+| E1 | Companies House fees | not stated | Incorporation **£100 online / £100 software / £124 paper**; same-day £156. Confirmation statement **£50** online. | GOV.UK "Companies House fees" (updated 25 Sep 2026) | **V** | About £150 in year 1 |
+| E2 | Director ID verification | not stated | Identity must be verified to incorporate or to be appointed a director: "you'll need to provide it as part of your appointment filing or when you incorporate a company". Routes: GOV.UK One Login, Post Office, or an authorised (AML-supervised) agent. The 18 Nov 2025 start date was not re-read (K). | GOV.UK "Verifying your identity for Companies House" (updated 19 Nov 2026) | **V** | £0 via One Login; agent fee NS |
+| E3 | Corporation tax | not stated | **19% / 25%**, limits **£50k / £250k**, marginal fraction **3/200**, for FY2026, FY2027 and FY2028. | OOTLAR Annex A; OOTLAR 1.38 | **V** | Year-1/2 losses mean no CT early |
+| E4 | Capital allowances (van, tools) | not shown | AIA **£1m**. **Main-rate FYA 50% for expenditure from 1 Jan 2027** (was 40%). Main-pool WDA **12% from 1 Apr 2027** (was 14%). Full expensing 100% (new plant, companies) continues. A van is plant; a car is not (K). | OOTLAR 1.42 and Annex A | **V** | Timing only; allowances add to losses |
+| E5 | Losses | not stated | Trading losses carried forward without time limit against later profits (CTA 2010 s.45 / Part 7ZA for post-2017 losses). The s.45 page was opened but the operative text was not extracted. | legislation.gov.uk CTA 2010 s.45 | K | Shelters later profits |
+| E6 | Dividends | none planned | Dividends only "out of profits available for the purpose", i.e. accumulated realised profits **less accumulated realised losses** (CA 2006 s.830(1)–(2)). **Early losses block dividends** until recovered. Rates 2026/27 and 2027/28: **10.75% / 35.75% / 39.35%**; allowance **£500**. Separately, "Modernising the distributions framework" (taxation of distributions and repayments of capital) takes effect **April 2028**. | legislation.gov.uk CA 2006 s.830 (opened); OOTLAR Annex A; OOTLAR 2.15 | **V** | No tax-efficient dividend in years 1–2 |
+| E7 | £238k as share capital vs director's loan | own funds | Loan repayments are not distributions and are not blocked by s.830. Share capital is returned only by a capital reduction or buy-back. Rules for repayments of capital may change from Apr 2028 (OOTLAR 2.15). SEIS/EIS are not available to a >30% owner (K). | CA 2006 s.830; OOTLAR 2.15; ITA 2007 (K) | V-partial | Structuring point: most of the £238k as a director's loan keeps a tax-free exit route (accountant to confirm) |
+| F1 | CE marking for inverters, batteries and panels | assumed CE OK | CE is recognised **indefinitely** for 21 regulations, explicitly including the **Electrical Equipment (Safety) Regs 2016/1101**, the **EMC Regs 2016/1091** and the **Radio Equipment Regs 2017/1206**, plus RoHS "in most circumstances" (via SI 2024/696, the Product Safety and Metrology etc. (Amendment) Regs 2024). | GOV.UK "Placing manufactured products on the market in Great Britain" | **V** | £0 for UKCA |
+| F2 | Importer duties | missing | Under EESR 2016 the importer must: check conformity and the DoC; put its name and UK address on the product; sample-test; keep a complaints register; keep documents for 10 years. Regulation numbers are from round 1 and were not re-opened (K). | SI 2016/1101 (K) | K | Test reports and technical-file checks: NS |
+| F3 | PSTI (WiFi or app inverters and batteries) | missing | Regime in force 29 Apr 2024. Applies to "relevant consumer products that can connect to the internet or a network". **Exclusions: EV charge points, medical devices, smart meters, certain computers, some vehicles. Inverters and home batteries are not excluded.** Importers must ensure a **Statement of Compliance accompanies the product**, investigate failures and keep records. Requirements: no default passwords, a vulnerability-reporting route, a published minimum update period. | GOV.UK "Regulations: consumer connectable product security" (updated 17 Mar 2025) | **V** (scope inferred: V-partial) | Admin; supplier SoC needed. Penalty level NS |
+| F4 | Cyber / smart rules for inverters and batteries | missing | SSES Programme: Phase 1 "energy smart appliance" regulations consultation (closed 5 Feb 2026; interim response revised timing for electric heating appliances; full response "in due course"). Phase 1 covers electric heating and EV charge points, with "minimum requirements … smart functionality, cybersecurity and grid stability". The programme names domestic BESS as an energy smart appliance, but **BESS is not in Phase 1**. A load-control licence consultation closed 18 Feb 2026; a class-exemptions response came out 10 Dec 2026. | GOV.UK SSES consultations (opened 16 Dec 2026) | **V** / V-partial | £0 now; a 2027–28 watch item for battery and inverter choice |
+
+---
+
+## 2. Detailed notes
+
+### 2.1 Question A: VAT from 1 April 2027 (top priority)
+
+**1. Current law (in force for supplies on or after 1 Apr 2027): VATA 1994 Sch 7A Group 2**
+
+The text below is from legislation.gov.uk, revised, up to date to 11 Dec 2026, opened 16 Dec 2026:
+
+> "Group 2 — Installation of energy-saving materials from 1st April 2027
+> 1. Relevant supplies of services of installing energy-saving materials in— (a) residential accommodation, or (b) a building intended for use solely for a relevant charitable purpose.
+> 2. Relevant supplies of energy-saving materials by a person who installs those materials in— (a) residential accommodation, or (b) a building intended for use solely for a relevant charitable purpose.
+> 3. [omitted] …
+> Note A1 [omitted] … Note 4 [omitted] … Note 5 [omitted] …
+> 6. For the purposes of this Group 'relevant supplies' means supplies made on or after 1st April 2027."
+
+Note 1(1) lists qualifying materials, including "(e) solar panels", "(l) electrical storage batteries within sub-paragraph (2)" and "(m) smart diverters".
+
+**2. What the omitted notes were**
+
+They were inserted by SI 2019/958 (as made, 20 May 2019):
+- **Item 2:** reduced rate where "the supply is made to a qualifying person and the residential accommodation is the qualifying person's sole or main residence", or to a relevant housing association, or relevant residential use. These are the **social-policy conditions**.
+- **Item 3 and Note A1:** "Item 3 does not apply to a supply so far as relating to the energy-saving materials installed if the open market value of the supply of the materials exceeds 60% of the cost of the total supply". This is the **60% test**.
+- **Note 4:** "qualifying person".
+- **Note 5:** "relevant housing association".
+
+**3. How they were removed**
+
+SI 2023/376 (as made, 28 Mar 2023, in force 1 May 2023), art 4(3):
+- "(b) for items 1 and 2 substitute— '1. Relevant supplies of services of installing energy-saving materials in residential accommodation. 2. Relevant supplies of energy-saving materials by a person who installs those materials in residential accommodation.'";
+- "(c) omit item 3";
+- "(d)(i) omit note A1 … (iii) omit note 4 … (iv) omit note 5";
+- "(v) … insert 6. … 'relevant supplies' means supplies made on or after 1st April 2027".
+
+SI 2024/24 later added the charitable-building limb and batteries.
+
+**4. HMRC's reading**
+
+VAT Notice 708/6 §2.2 confirms that the conditions belonged only to the old periods:
+
+> "From 1 October 2019 until 31 March 2022 [GB] … During these periods the reduced rate was subject to one of the social policy conditions being satisfied or the 60% threshold not being exceeded."
+
+§1 says: "From 1 April 2027 onwards, supplies of installations of energy-saving materials will revert to the reduced rate of VAT of 5%."
+
+Caveat: the Notice was last updated 31 Jan 2024 and has no dedicated post-2027 section.
+
+**5. Budget 2026 (28 Oct 2026)**
+
+OOTLAR 2.22 (5 Nov 2026):
+
+> "the government will lay secondary legislation … to include heat batteries within the VAT relief … This change will take effect from 1 April 2027. As announced when the temporary zero rate was introduced in 2022, the rate of VAT relief for energy-saving materials will revert to 5 per cent from 1 April 2027."
+
+There is no extension of the zero rate and no re-introduction of conditions.
+
+**Answer to A:** the 5% rate from 1 Apr 2027 applies **without** the social-policy conditions and **without** the 60% materials test. A PV + battery supply-and-install job in a dwelling is 5% however materials-heavy it is. The study's 5% assumption is correct.
+
+Residual risks:
+- A future Finance Act or SI could change this. None was announced at Budget 2026.
+- Single vs multiple supply. Non-qualifying extras (for example EV chargers, consumer-unit upgrades not ancillary to the installation, bird-proofing priced separately) may be standard-rated. See Notice 708/6 §2.5 on single and mixed supplies.
+
+**Market-timing effect (from round 1, still valid):** competitors can sell at 0% until 31 Mar 2027. Tax-point rules (deposits and payments before 1 Apr 2027) may pull demand forward into Q1 2027. This is not quantified here.
+
+### 2.2 Question B: duty and trade remedies (Trade Tariff API, 16 Dec 2026 and `as_of=2027-02-01`)
+
+| Code | Description | Third-country duty | Trade remedies (China) | Other |
+|---|---|---|---|---|
+| 8541 43 00 00 | PV modules / panels | 0.00% | none | — |
+| 8541 42 00 00 | PV cells not in modules | 0.00% | none | — |
+| 8504 40 84 90 | Inverters with MPPT, other | 0.00% | none | likely code for hybrid PV inverters (confirm with an ATaR) |
+| 8504 40 87 90 | Other inverters | 0.00% | none | — |
+| 8504 40 95 90 | Other static converters | 0.00% | none | — |
+| 8504 40 60 90 | Accumulator chargers, other | 0.00% | none | — |
+| 8507 60 00 90 (to 31 Dec 2026) | Li-ion, other | 2.00% | none | suspensions apply only to specified vehicle packs |
+| 8507 60 90 90 (from 1 Jan 2027) | Li-ion, other (not individual cells) | 2.00% | none | suspension footnote DS741 covers vehicle packs only |
+| 8507 60 90 27 (from 1 Jan 2027) | LFP modules 11.3–29.4 kWh of specified size, "for the assembly of electric accumulators" | 2.00% | none | 0% suspension 1 Jan–30 Jun 2027. Applies to modules for assembly, not finished home batteries (V-partial) |
+| 7610 90 90 10 | Al profiles, tubes etc., unassembled, not welded | 6.00% | **AD0012:** Press Metal 15.6%; Nanshan 0%; Haomei 11.4%; non-sampled co-operating 15.4%; **all other 35.1%**; exempt 8A04 (structures, sub-assemblies, finished-goods kits, >310 mm or >14 kg/m) | to 16 Dec 2027 |
+| 7610 90 90 91/92/95 | Sub-assemblies / kits / other | 6.00% | none | — |
+| 7604 29 10 00, 7604 29 90 90 | Al bars, rods, profiles | 6.00% | AD0012 (same rates) | 7604291000 has a 0% suspension (scope not checked) |
+| 7616 99 90 99 | Other articles of aluminium | 6.00% | none | 0% suspension (footnote scope not checked) |
+| 7616 99 10 99 | Cast aluminium articles, other | 6.00% | none | 0% suspension to 2028 (scope not checked) |
+| 8544 42 90 90 / 8544 42 90 45 | Conductors ≤1 kV with connectors / solar connector | 2.00% | none | — |
+| 8544 49 95 90 | Conductors 80 V–1 kV | 2.00% | none | — |
+| 8544 60 10 90 / 8544 60 10 10 | Conductors >1 kV, copper / solar connector | 2.00% | none | — |
+
+**Codes from the brief that do not exist in the UK tariff:** 8541430010, 8504409090, 8504408400 (leaf), 7610909000 (leaf) and 7616999090. Use the codes in the table above.
+
+**ADD 2292** was an EU measure. It expired on 3 Sep 2018 (GOV.UK notice, 5 Sep 2018) and is not in the UK tariff. **There is no live UK anti-dumping or countervailing measure on Chinese PV modules or cells.**
+
+**Estimated duty per Phase-2 container:**
+
+| Item | Value basis | Duty |
+|---|---|---|
+| Batteries | 2% × ~£27.8k | about £556 |
+| Panels | 0% | £0 |
+| Inverters | 0% | £0 |
+| Cables, if imported | 2% | small |
+| **Total** | | **about £0.6k** (CIF basis slightly more) |
+
+The study's £750 is sufficient **provided mounting is not imported from China**. If Chinese extruded rails (unassembled profiles) were imported from an exporter without an individual rate, duty would be 6% + 35.1%. Kits and sub-assemblies are exempt from the ADD but still pay 6%.
+
+### 2.3 Question C: WEEE and batteries
+
+**WEEE (GOV.UK guidance, 12 Aug 2025)**
+- The importer is the producer. Phase 2 makes the company a producer.
+- At 5 t or more a year it must be in a PCS (join by 15 Nov, or within 28 days of entering the market). One container ≈ 13.4 t of PV and inverters (round-1 weight assumption).
+- Other duties: the crossed-out bin symbol and date mark, reuse and treatment information within 1 year, giving the producer registration number to distributors, and 4-year records.
+- Regulator charge per non-small PCS member: **£836.89/yr** (EA charging scheme para 8(2)(f)).
+- PCS commercial fees and PV obligation costs are **not published (NS)**.
+- PV obligations depend on the household collection target by category. The UK B2C/B2B split for domestic PV is set by the producer's declaration; the guidance on identifying B2C was not opened.
+- A WEEE reform consultation (Defra, 10 Dec 2024, "Electrical waste: reforming the producer responsibility system") exists. Its outcome was not checked.
+
+**Batteries (GOV.UK, 11 May 2026)**
+- Industrial battery producer: register with OPSS on the NPWD within 28 days and report by 31 March. No fee is shown.
+- Free take-back duty applies. Waste must go to an ABTO or ABE.
+- A home battery is "industrial" by the definition (not designed to be hand-carried). This reading is V-partial; the EA/Defra/OPSS classification guidance was not opened.
+- Battery weight in EEE is reported under the battery regime, separately from WEEE.
+
+### 2.4 Question D: employer costs (estimated on the study's £48k / £28k / £17.5k payroll)
+
+| Item | 2026/27 | 2027/28 | Source |
+|---|---|---|---|
+| Employer NIC | 15% above £96/wk | same | Annex A |
+| Gross NIC | ≈ £11,775 | ≈ £11,775 | calculation |
+| Employment Allowance | −£10,500 | −£10,500 | GOV.UK EA; Annex A |
+| **Net NIC** | **≈ £1,275** | **≈ £1,275** | estimated |
+| Employer pension (3% of £6,240–£50,270) | ≈ £2,243 | ≈ £2,243 | DWP review 3 Nov 2026; 3% is K |
+| **Total on-costs** | **≈ £3.5k/yr** | **≈ £3.5k/yr** | estimated |
+
+- NLW £13.21 applies from 1 Apr 2027.
+- Day-one SSP from 6 Apr 2026, at £123.25/week (2026/27).
+- From 1 Jan 2027, unfair-dismissal rights start after **6 months**.
+- CIS contractor registration is needed before the first subcontractor.
+
+### 2.5 Question E: company and corporation tax
+- **Companies House:** incorporation £100 online; confirmation statement £50. ID verification must be done to incorporate or be appointed.
+- **Corporation tax:** 19% / 25% with marginal relief, FY2026 to FY2028.
+- **Capital allowances:** AIA £1m; main-rate FYA 50% from 1 Jan 2027; WDA 12% from 1 Apr 2027; full expensing continues.
+- **Losses** carry forward (K).
+- **Dividends** are blocked by accumulated realised losses (CA 2006 s.830, quoted above). The dividend tax rates are V.
+- **Capital structure:** a director's loan can be repaid without regard to s.830. The distributions and repayments-of-capital reform takes effect from April 2028. Accountant to advise.
+
+### 2.6 Question F: product safety and cyber
+- CE is accepted indefinitely for EESR, EMC and RER, so no UKCA re-marking is needed.
+- Importer duties under EESR 2016 (K).
+- PSTI applies to connectable inverters and batteries sold to consumers. They are not on the exclusion list. The importer must make sure a Statement of Compliance accompanies the product.
+- SSES Phase 1 energy-smart-appliance rules (cyber, smart functionality) currently target electric heating and EV charge points. Home BESS is named as an ESA in the programme but is not in Phase 1.
+- No GB rule restricting remote access by Chinese inverters was found.
+
+---
+
+## 3. Key findings that change the study
+
+1. **VAT from 1 Apr 2027 is an unconditional 5%. The round-1 "possible 20%" downside is removed.**
+   - SI 2023/376 art 4(3)(c)–(d) omitted Sch 7A Group 2 item 3, Note A1 (60% test) and Notes 4–5 (social-policy definitions).
+   - Group 2 now covers "relevant supplies" (on or after 1 Apr 2027) of installing energy-saving materials, and of materials supplied by the installer, in residential accommodation.
+   - Budget 2026 confirmed the reversion to 5% and added heat batteries. It did not extend the 0% rate.
+   - Sources: legislation.gov.uk VATA 1994 Sch 7A (revised to 11 Dec 2026); SI 2023/376; SI 2019/958; OOTLAR 2.22 (5 Nov 2026); VAT Notice 708/6 §2.2.
+2. **Duty is about £0.6k per container, and there is no live anti-dumping duty on Chinese PV.**
+   - PV 8541430000: 0%. Inverters 850440xx: 0%. Li-ion: 2% (code changes to 8507609090 from 1 Jan 2027).
+   - ADD 2292 expired 3 Sep 2018.
+   - The study's £750 is adequate.
+   - Source: UK Trade Tariff API (16 Dec 2026 and as_of 2027-02-01); GOV.UK ADD 2292 notice.
+3. **Do not import Chinese aluminium rails as loose profiles.**
+   - AD0012 adds 15.6% / 11.4% / 15.4% / 0% for named exporters and **35.1% for all others** on 7610909010 and 7604 profiles, on top of 6% MFN, until 16 Dec 2027.
+   - Kits and sub-assemblies are exempt from the ADD (6% only).
+   - Source: Trade Tariff API measure 552, Taxation notice 2022/11.
+4. **Phase 2 adds producer compliance costs that are missing from the study.**
+   - WEEE PCS membership is required above 5 t. The EA member charge is £836.89/yr; PCS fees are not published.
+   - Batteries: register as an industrial battery producer with OPSS within 28 days, report annually and provide free take-back.
+   - Importer duties apply under PSTI (Statement of Compliance) and EESR. CE stays valid indefinitely.
+   - Sources: GOV.UK EEE producer guidance; Waste batteries producer responsibility (11 May 2026); EA Charging Scheme 2018; PSTI guidance; "Placing manufactured products on the market in GB".
+5. **Employer costs are now confirmed and are modest. Employment-law exposure rises from 1 Jan 2027.**
+   - NIC 15% over £96/wk with a £10,500 Employment Allowance leaves net NIC ≈ £1.3k/yr. Pension ≈ £2.2k/yr.
+   - NLW is £13.21 from 1 Apr 2027. Day-one SSP is £123.25/wk.
+   - The unfair-dismissal qualifying period is 6 months from 1 Jan 2027, with an uncapped compensatory award.
+   - Corporation tax stays at 19% / 25%. The 50% FYA and 12% WDA changes are timing only.
+   - Dividends are blocked while accumulated losses exist (CA 2006 s.830).
+   - Sources: OOTLAR Annex A; GOV.UK NMW rates; Employment Allowance; ERA timeline (2 Dec 2026); DWP AE review (3 Nov 2026).
+
+## 4. Gaps / not found
+- **WEEE:** PCS commercial pricing for PV and inverters (per tonne or per member); the outcome of the Defra 2024 WEEE reform consultation.
+- **Batteries:**
+  - industrial vs portable classification guidance (EA/Defra/OPSS), not opened;
+  - industrial take-back cost per battery;
+  - any GB battery-regulation reform consultation (none found on GOV.UK).
+- **Tariff:**
+  - formal classification of hybrid inverters (8504408490 vs others) and of battery systems that include an inverter or BMS; needs a broker or an Advance Tariff Ruling;
+  - whether an AD0012 expiry review was opened (the measure ends 16 Dec 2027);
+  - the scope of the 0% suspensions on 7616 lines.
+- **CBAM:** aluminium article scope and the £50k threshold were not re-opened.
+- **VAT domestic reverse charge:** end-user exclusion wording (technical guide not opened).
+- **Not re-opened this round (K):**
+  - EESR 2016 importer regulation numbers;
+  - CTA 2010 loss carry-forward operative text;
+  - auto-enrolment employer 3% minimum and £10k trigger;
+  - right-to-work penalties;
+  - Flat Rate Scheme and bad-debt relief details.
+- **Not stated:** SSP rate for 2027/28 (not yet published on the pages opened); PSTI penalty levels.
+- **Uncertain:** whether VAT Notice 708/6 will be reissued before April 2027. The current version dates from 31 Jan 2024.
